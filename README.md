@@ -7,11 +7,11 @@ The relay stores and forwards client-protected frames. It does not hold the clie
 > [!WARNING]
 > Research stage. Not independently audited or production-ready. Local resource controls do not establish safe public deployment.
 
-## How this fits the next transport direction
+## The relay and the planned mixnet
 
-The project intends to explore QSL end-to-end encrypted exchange over **Katzenpost (KP)** after the vault and necessary application prerequisites are ready. This repository documents the existing mailbox/invitation relay; it is not a KP implementation. The planned direction does not establish that existing relay responsibilities have been replaced or that migration is complete.
+This repository implements the existing mailbox and invitation relay. QSL plans to evaluate **Katzenpost/Pigeonhole (KP)** to limit what network observers can infer about a conversation. Katzenpost mixes traffic and Pigeonhole provides encrypted storage and retrieval. The two-client experiment is still ahead.
 
-Read the [November 2026 project update](https://github.com/QuantumShieldLabs/qsl-protocol/blob/main/docs/public/PROJECT_STATUS_2026-11.md) for current progress and the boundary between development candidates, public source and plans.
+A useful place to begin is the [relay configuration guide](docs/CONFIGURATION.md). Follow `PULL_LEASE_SECS` to see when a queued item becomes eligible for redelivery. The sender learns something different from the proposed authenticated receipt issued by a recipient’s device. [Delivery-receipt research note](https://quantumshieldlabs.org/technology/delivery-receipts/) · [Current project status](https://quantumshieldlabs.org/progress/)
 
 ## Trust and visibility
 
