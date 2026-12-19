@@ -38,7 +38,7 @@ These are the published v1 interfaces. Proposed successor interfaces are separat
 ## Run locally
 
 ```bash
-cargo run
+cargo run --locked
 ```
 
 The default bind is loopback, `127.0.0.1:8080`. Keep development experiments local and use synthetic data.
